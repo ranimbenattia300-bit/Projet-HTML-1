@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            background-color: #eeeeee;
+            font-family: Arial, sans-serif;
+            color: #222222;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header, main, footer {
+            background-color: white;
+            width: 80%;
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        header, footer {
+            text-align: center;
+        }
+
+        nav a {
+            margin: 8px;
+            color: #222222;
+        }
+
+        section {
+            margin: 25px 10px;
+            padding: 10px;
+        }
+
+        video {
+            max-width: 100%;
+        }
+
+        input, textarea {
+            padding: 7px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header id="home">
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- About section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am a student interested in programming and technology.</p>
+            <h3>My interests</h3>
+            <ul>
+                <li>Programming</li>
+                <li>Web development</li>
+                <li>Artificial intelligence</li>
+            </ul>
+        </section>
+
+        <!-- Work section -->
+        <section id="work">
+            <h2>My Work</h2>
+            <p>Here are some projects I have worked on:</p>
+            <ol>
+                <li>Personal website</li>
+                <li>Python guessing game</li>
+                <li>Artificial intelligence project</li>
+            </ol>
+
+            <h3>Video</h3>
+            <video width="300" controls>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support the video.
+            </video>
+        </section>
+
+        <!-- Resume section -->
+        <section id="resume">
+            <h2>My Resume</h2>
+            <p>My skills:</p>
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Beginner</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Contact section with HTML form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="get">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>My Portfolio - 2026</p>
+    </footer>
+
+</body>
+</html>
